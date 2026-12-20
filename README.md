@@ -26,7 +26,7 @@ claude plugin install weilliptic-receipts@weilliptic-windows
 
 Or in Claude Code: `/plugin`, then the `weilliptic-windows` marketplace, then **weilliptic-receipts**.
 
-Restart Claude Code. The first session in a repository installs the git hooks (`post-commit` and `reference-transaction`) and adds `.weilliptic/` to `.gitignore`.
+Restart Claude Code. The first session in a repository installs the git hooks (`post-commit` and `reference-transaction`). The hooks keep their local ledger in `.weilliptic/` in the project; add `.weilliptic/` to the project's `.gitignore`.
 
 ### Update
 
