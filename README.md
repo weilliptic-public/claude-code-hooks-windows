@@ -19,12 +19,23 @@ The plugin finds the wallet in your **Downloads** folder (`C:\Users\<you>\Downlo
 
 ### Install
 
+The plugin is listed in the Weilliptic marketplace, next to the macOS and Linux plugins; install the Windows one:
+
 ```powershell
-claude plugin marketplace add weilliptic-public/claude-code-hooks-windows
-claude plugin install weilliptic-receipts@weilliptic-windows
+claude plugin marketplace add weilliptic-public/claude-plugins-marketplace
+claude plugin install weilliptic-receipts-windows@weilliptic-marketplace
 ```
 
-Or in Claude Code: `/plugin`, then the `weilliptic-windows` marketplace, then **weilliptic-receipts**.
+Or in Claude Code: `/plugin`, then the `weilliptic-marketplace` marketplace, then **weilliptic-receipts-windows**.
+
+**Installed 0.1.0 from this repo's own marketplace (`weilliptic-windows`)?** Move to the Weilliptic marketplace once:
+
+```powershell
+claude plugin uninstall weilliptic-receipts@weilliptic-windows
+claude plugin marketplace remove weilliptic-windows
+```
+
+then install as above.
 
 Restart Claude Code. The first session in a repository installs the git hooks (`post-commit` and `reference-transaction`). The hooks keep their local ledger in `.weilliptic/` in the project; add `.weilliptic/` to the project's `.gitignore`.
 
@@ -33,14 +44,14 @@ Restart Claude Code. The first session in a repository installs the git hooks (`
 Close Claude Code first (Windows can't replace a running `.exe`), then:
 
 ```powershell
-claude plugin marketplace update weilliptic-windows
-claude plugin update weilliptic-receipts@weilliptic-windows
+claude plugin marketplace update weilliptic-marketplace
+claude plugin update weilliptic-receipts-windows@weilliptic-marketplace
 ```
 
 ### Remove
 
 ```powershell
-claude plugin uninstall weilliptic-receipts@weilliptic-windows
+claude plugin uninstall weilliptic-receipts-windows@weilliptic-marketplace
 ```
 
 ## What it does
